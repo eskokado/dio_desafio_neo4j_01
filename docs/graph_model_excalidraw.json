@@ -1,0 +1,54 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {"type":"ellipse","version":1,"versionNonce":1001,"isDeleted":false,"id":"node-user","x":-420,"y":-140,"width":120,"height":120,"angle":0,"strokeColor":"#1e293b","backgroundColor":"#e2e8f0","fillStyle":"hachure","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"seed":10,"groupIds":[],"locked":false},
+    {"type":"text","version":1,"versionNonce":1002,"isDeleted":false,"id":"label-user","x":-395,"y":-105,"width":70,"height":25,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":1,"strokeStyle":"solid","roughness":0,"opacity":100,"seed":11,"groupIds":[],"locked":false,"text":"User","fontSize":20,"fontFamily":1,"textAlign":"center","verticalAlign":"middle","baseline":18},
+    {"type":"text","version":1,"versionNonce":1003,"isDeleted":false,"id":"props-user","x":-560,"y":-165,"width":140,"height":80,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":1,"strokeStyle":"solid","roughness":0,"opacity":100,"seed":12,"groupIds":[],"locked":false,"text":"userId\nname\nemail\ncreatedAt","fontSize":16,"fontFamily":1,"textAlign":"left","verticalAlign":"top","baseline":18},
+
+    {"type":"ellipse","version":1,"versionNonce":1011,"isDeleted":false,"id":"node-content","x":-10,"y":-160,"width":120,"height":120,"angle":0,"strokeColor":"#1e293b","backgroundColor":"#e2e8f0","fillStyle":"hachure","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"seed":20,"groupIds":[],"locked":false},
+    {"type":"text","version":1,"versionNonce":1012,"isDeleted":false,"id":"label-content","x":15,"y":-125,"width":80,"height":25,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","text":"Content","fontSize":20,"fontFamily":1,"textAlign":"center","verticalAlign":"middle","baseline":18},
+    {"type":"text","version":1,"versionNonce":1013,"isDeleted":false,"id":"props-content","x":130,"y":-185,"width":180,"height":70,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","text":"contentId\ntitle\nreleasedYear","fontSize":16,"fontFamily":1,"textAlign":"left","verticalAlign":"top","baseline":18},
+
+    {"type":"ellipse","version":1,"versionNonce":1021,"isDeleted":false,"id":"node-movie","x":250,"y":-220,"width":100,"height":100,"angle":0,"strokeColor":"#1e293b","backgroundColor":"#f1f5f9","fillStyle":"hachure","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"seed":30,"groupIds":[],"locked":false},
+    {"type":"text","version":1,"versionNonce":1022,"isDeleted":false,"id":"label-movie","x":275,"y":-185,"width":60,"height":25,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","text":"Movie","fontSize":18,"fontFamily":1,"textAlign":"center","verticalAlign":"middle","baseline":18},
+    {"type":"text","version":1,"versionNonce":1023,"isDeleted":false,"id":"props-movie","x":360,"y":-215,"width":160,"height":30,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","text":"durationMinutes","fontSize":16,"fontFamily":1,"textAlign":"left","verticalAlign":"top","baseline":18},
+
+    {"type":"ellipse","version":1,"versionNonce":1031,"isDeleted":false,"id":"node-series","x":250,"y":-70,"width":110,"height":110,"angle":0,"strokeColor":"#1e293b","backgroundColor":"#f1f5f9","fillStyle":"hachure","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"seed":40,"groupIds":[],"locked":false},
+    {"type":"text","version":1,"versionNonce":1032,"isDeleted":false,"id":"label-series","x":280,"y":-35,"width":60,"height":25,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","text":"Series","fontSize":18,"fontFamily":1,"textAlign":"center","verticalAlign":"middle","baseline":18},
+    {"type":"text","version":1,"versionNonce":1033,"isDeleted":false,"id":"props-series","x":370,"y":-60,"width":200,"height":80,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","text":"seasons\nepisodes\nepisodeAvgMinutes","fontSize":16,"fontFamily":1,"textAlign":"left","verticalAlign":"top","baseline":18},
+
+    {"type":"ellipse","version":1,"versionNonce":1041,"isDeleted":false,"id":"node-genre","x":-10,"y":80,"width":100,"height":100,"angle":0,"strokeColor":"#1e293b","backgroundColor":"#e2e8f0","fillStyle":"hachure","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"seed":50,"groupIds":[],"locked":false},
+    {"type":"text","version":1,"versionNonce":1042,"isDeleted":false,"id":"label-genre","x":15,"y":115,"width":60,"height":25,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","text":"Genre","fontSize":18,"fontFamily":1,"textAlign":"center","verticalAlign":"middle","baseline":18},
+    {"type":"text","version":1,"versionNonce":1043,"isDeleted":false,"id":"props-genre","x":120,"y":95,"width":120,"height":25,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","text":"name","fontSize":16,"fontFamily":1,"textAlign":"left","verticalAlign":"top","baseline":18},
+
+    {"type":"ellipse","version":1,"versionNonce":1051,"isDeleted":false,"id":"node-actor","x":-420,"y":60,"width":110,"height":110,"angle":0,"strokeColor":"#1e293b","backgroundColor":"#e2e8f0","fillStyle":"hachure","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"seed":60,"groupIds":[],"locked":false},
+    {"type":"text","version":1,"versionNonce":1052,"isDeleted":false,"id":"label-actor","x":-395,"y":100,"width":60,"height":25,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","text":"Actor","fontSize":18,"fontFamily":1,"textAlign":"center","verticalAlign":"middle","baseline":18},
+    {"type":"text","version":1,"versionNonce":1053,"isDeleted":false,"id":"props-actor","x":-560,"y":80,"width":200,"height":60,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","text":"actorId\nname\nbornYear","fontSize":16,"fontFamily":1,"textAlign":"left","verticalAlign":"top","baseline":18},
+
+    {"type":"ellipse","version":1,"versionNonce":1061,"isDeleted":false,"id":"node-director","x":-420,"y":220,"width":120,"height":120,"angle":0,"strokeColor":"#1e293b","backgroundColor":"#e2e8f0","fillStyle":"hachure","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"seed":70,"groupIds":[],"locked":false},
+    {"type":"text","version":1,"versionNonce":1062,"isDeleted":false,"id":"label-director","x":-390,"y":260,"width":80,"height":25,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","text":"Director","fontSize":18,"fontFamily":1,"textAlign":"center","verticalAlign":"middle","baseline":18},
+    {"type":"text","version":1,"versionNonce":1063,"isDeleted":false,"id":"props-director","x":-560,"y":240,"width":210,"height":60,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","text":"directorId\nname\nbornYear","fontSize":16,"fontFamily":1,"textAlign":"left","verticalAlign":"top","baseline":18},
+
+    {"type":"arrow","version":1,"versionNonce":1071,"isDeleted":false,"id":"edge-watched","x":-300,"y":-80,"width":280,"height":0,"angle":0,"strokeColor":"#0ea5e9","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"seed":80,"groupIds":[],"locked":false,"points":[[0,0],[280,0]],"startArrowhead":"none","endArrowhead":"arrow"},
+    {"type":"text","version":1,"versionNonce":1072,"isDeleted":false,"id":"label-watched","x":-260,"y":-115,"width":300,"height":60,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","text":"WATCHED\nrating, watchedAt, progressPercent","fontSize":14,"fontFamily":1,"textAlign":"left","verticalAlign":"top","baseline":18},
+
+    {"type":"arrow","version":1,"versionNonce":1081,"isDeleted":false,"id":"edge-in-genre","x":50,"y":-40,"width":0,"height":120,"angle":0,"strokeColor":"#10b981","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"seed":90,"groupIds":[],"locked":false,"points":[[0,0],[0,120]],"startArrowhead":"none","endArrowhead":"arrow"},
+    {"type":"text","version":1,"versionNonce":1082,"isDeleted":false,"id":"label-in-genre","x":60,"y":20,"width":120,"height":30,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","text":"IN_GENRE","fontSize":14,"fontFamily":1,"textAlign":"left","verticalAlign":"top","baseline":18},
+
+    {"type":"arrow","version":1,"versionNonce":1091,"isDeleted":false,"id":"edge-acted-in","x":-310,"y":115,"width":280,"height":-190,"angle":0,"strokeColor":"#f59e0b","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"seed":100,"groupIds":[],"locked":false,"points":[[0,0],[280,-190]],"startArrowhead":"none","endArrowhead":"arrow"},
+    {"type":"text","version":1,"versionNonce":1092,"isDeleted":false,"id":"label-acted-in","x":-250,"y":60,"width":120,"height":30,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","text":"ACTED_IN","fontSize":14,"fontFamily":1,"textAlign":"left","verticalAlign":"top","baseline":18},
+
+    {"type":"arrow","version":1,"versionNonce":1101,"isDeleted":false,"id":"edge-directed","x":-300,"y":280,"width":290,"height":-330,"angle":0,"strokeColor":"#ef4444","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"seed":110,"groupIds":[],"locked":false,"points":[[0,0],[290,-330]],"startArrowhead":"none","endArrowhead":"arrow"},
+    {"type":"text","version":1,"versionNonce":1102,"isDeleted":false,"id":"label-directed","x":-240,"y":160,"width":120,"height":30,"angle":0,"strokeColor":"#0f172a","backgroundColor":"transparent","text":"DIRECTED","fontSize":14,"fontFamily":1,"textAlign":"left","verticalAlign":"top","baseline":18},
+
+    {"type":"line","version":1,"versionNonce":1111,"isDeleted":false,"id":"spec-content-movie","x":150,"y":-110,"width":120,"height":-90,"angle":0,"strokeColor":"#64748b","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":1,"strokeStyle":"dashed","roughness":1,"opacity":100,"seed":120,"groupIds":[],"locked":false,"points":[[0,0],[120,-90]],"startArrowhead":"none","endArrowhead":"none"},
+    {"type":"line","version":1,"versionNonce":1112,"isDeleted":false,"id":"spec-content-series","x":150,"y":-110,"width":120,"height":50,"angle":0,"strokeColor":"#64748b","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":1,"strokeStyle":"dashed","roughness":1,"opacity":100,"seed":121,"groupIds":[],"locked":false,"points":[[0,0],[120,50]],"startArrowhead":"none","endArrowhead":"none"}
+  ],
+  "appState": {
+    "gridSize": 20,
+    "viewBackgroundColor": "#ffffff",
+    "currentItemFontFamily": 1
+  }
+}
